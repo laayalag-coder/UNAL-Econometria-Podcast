@@ -443,6 +443,6 @@ plt.tight_layout()  # Ajusta márgenes automáticamente para que los títulos no
 plt.show()
 # %%
 # ==============================================================================
-
+# Todavía hay que revisar ciertas cosas
 
 
